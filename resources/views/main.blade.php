@@ -16,9 +16,15 @@
                     alt=""></video>
                 <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
                 <div class="main-text">
-                    <h1 class="t1">ART</h1>
-                    <h1 class="t2">MUSIC</h1>
-                    <h3 class="t3">ANIMATION</h3>
+                    <a href="">
+                        <h1 class="t1">ART</h1>
+                    </a>
+                    <a href="/music">
+                        <h1 class="t2">MUSIC</h1>
+                    </a>
+                    <a href="/animation">
+                        <h3 class="t3">ANIMATION</h3>
+                    </a>
                     <img src="{{  asset('imgs/markiplier.webp') }}" alt="">
                     <p class="t4">CREATOR OF ‘MAU MAKAN APA?’ COMIC, SOUNDTRACK & SERIES</p>
                 </div>

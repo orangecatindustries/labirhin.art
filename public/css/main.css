@@ -328,6 +328,10 @@ header a {
     left: 12%;
 }
 
+.main-text a {
+    text-decoration: none;
+}
+
 .t1 {
     top: 14%;
 }
