@@ -1,3 +1,33 @@
+@php
+    $links = [
+        ['/hexa'],
+        ['/newmenu'],
+        ['/psychologicalhorrorexperiment'],
+        ['/catastrophicfailure'],
+        ['/runwayofcataloghorror'],
+        ['/dawninlawucity'],
+        ['/goingbacktowhereibegin'],
+        ['/maumakanapaost'],
+        ['/inilagi'],
+        ['/stop'],
+        ['/selamatberbelanja'],
+        ['/needsomeonelikeyou'],
+        ['/bambangsnewface'],
+        ['/kandangkeruatansuper'],
+        ['/apamaknanya'],
+        ['/notasgoodasiusedtobe'],
+        ['/movingawayfromperfect'],
+        ['/hurtoverlay'],
+        ['/thestarsarefallingmusic'],
+        ['/goingtopunchyou'],
+        ['/deusexmachina'],
+        ['/latenightwork'],
+        ['/sahabatterbaiksedunia'],
+        ['/fightover'],
+        ['/revisisetelahrevisi'],
+    ]
+@endphp
+
 <x-layout>
     <x-slot:head>
         <link rel="stylesheet" href="{{ asset('css/englishdub.css') }}">

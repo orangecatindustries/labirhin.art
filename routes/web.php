@@ -25,3 +25,7 @@ Route::get('/animation/', function () {
 Route::get('/music/', function () {
     return view('music');
 });
+
+Route::get('/musicinfo/', function () {
+    return view('music');
+});
