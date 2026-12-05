@@ -39,6 +39,7 @@
                 </div>
             @endforeach
         </div>
+        <div class="footer-line"></div>
         <h3 style="margin: 10px; margin-top: 12px;">©2021-2026 Bajra Gadha Panglima Balangga a.k.a. Labirhin - All Rights Reserved</h3>
         <h3 style="margin: 10px;">for contact: <b>hi@scraper.die</b></h3>
         <h3 style="margin: 10px; margin-bottom: 15px;">website made with love, by laurah ♥</h3>

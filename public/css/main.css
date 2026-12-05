@@ -1019,6 +1019,7 @@ footer h3 {
     filter: opacity(0.5);
     margin: 12px 0px 12px 0px;
     text-align: center;
+    width: 380px;
 }
 
 .ext-links {
@@ -1030,7 +1031,7 @@ footer h3 {
 
 .logo-foot {
     padding: 10px;
-    box-shadow: rgba(255, 151, 32, 0.2) 0px 0px 12px;
+    box-shadow: rgba(255, 151, 32, 0.2) 0px 0px 6px;
     transition: 0.2s;
 }
 
@@ -1040,7 +1041,7 @@ footer h3 {
 
 .logo-foot:hover {
     transition: 0.2s;
-    background-color: #3b3b3b;
+    background-color: rgb(19, 19, 19);
     transform: scale(1.10);
 }
 
@@ -1060,6 +1061,12 @@ footer {
 .footer-second,
 .footer-third {
     display: flex;
+}
+
+.footer-line {
+    border: 1px solid var(--main-border-color);
+    width: 30%;
+    margin: 20px 0px 16px;
 }
 
 b {
@@ -1515,6 +1522,10 @@ b.unblurred {
 
     footer {
         margin-top: 5em;
+    }
+
+    .footer-line {
+        width: 80%;
     }
 
     .footer-nav {
