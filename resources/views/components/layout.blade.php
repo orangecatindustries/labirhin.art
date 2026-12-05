@@ -17,6 +17,16 @@
     {{ $head ?? '' }}
     <script src="https://unpkg.com/htmx.org@2.0.4"></script>
     <script src="https://unpkg.com/htmx-ext-head-support@2.0.1/head-support.js"></script>
+    <script>
+        function onPageReady(fn) {
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', fn);
+            } else {
+                fn();
+            }
+            document.addEventListener('htmx:afterSettle', fn);
+        }
+    </script>
 </head>
 
 <body hx-ext="head-support" hx-boost="true" hx-target="#page-content" hx-select="#page-content" hx-swap="outerHTML">

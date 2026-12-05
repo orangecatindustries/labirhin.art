@@ -69,60 +69,62 @@
     </div>
     <script src="{{ asset("js/canva.js") }}"></script>
     <script>
-        const titleText = document.querySelector(".text-again")
-        const topText = document.querySelector(".h2-below");
-        const bottomText = document.querySelector(".bottom-text");
-        const langSwitch = document.getElementById("langswitch");
-        const langDrop = document.getElementById("langdrop");
+        {
+            const titleText = document.querySelector(".text-again")
+            const topText = document.querySelector(".h2-below");
+            const bottomText = document.querySelector(".bottom-text");
+            const langSwitch = document.getElementById("langswitch");
+            const langDrop = document.getElementById("langdrop");
 
-        const text = {
-            english: {
-                title: titleText.innerHTML,
-                top: topText.innerHTML,
-                bottom: bottomText.innerHTML
-            },
-            indonesian: {
-                title: `<h1>TENTANG SAYA</h1> <h2>(about me)</h2>`,
-                top: `Aku <strong>Bajra Gadha Panglima Balangga</strong>, tapi kebanyakan orang mengenalku sebagai <span id="meow">Labirhin</span>.<br> Aku mendapat nickname itu setelah aku menonton The Maze Runner, trus aku jadi suka labirin.<br>Aku lahir tahun 2006 di Indonesia, sekarang aku tinggal di Yogyakarta, Ulang tahun ku bersamaan dengan ulang tahun kota. Aku suka film dan animasi, tapi aku milih-milih kalo sama anime, aku suka anime klasik seperti Akira dan Doraemon.`,
-                bottom: `Film kesukaanku, Bullet Train -- bukan film yang deep, tapi berhasil bikin lock in. Untuk animasi, Isle of Dogs punya tempat special untuk menginspirasi kecintaanku terhadap cerita tentang hewan yang bisa berbicara.<br>Aku suka musik dari waktu aku masih kecil. Aku mulai dari FL Studio, terpengaruh dari kesukaanku terhadap Dubstep dan artist seperti Eliminate. Setelah suara keras menjadi masalah di musik musikku, aku bertransisi untuk membuat musik dengan style soundtrack, menghargai mendalamnya dan bagaimana itu meningkatkan cerita tanpa harus berlebihan.<br>Aku bukanlah penggemar game, tapi aku suka sekali Drawing Attack di Roblox. Aku tidak sabar untuk menjelajahi musik, animasi, dan bercerita.<br>Terima kasih untuk mengenal sedikit hal tentang aku!`,
-            }
-        };
+            const text = {
+                english: {
+                    title: titleText.innerHTML,
+                    top: topText.innerHTML,
+                    bottom: bottomText.innerHTML
+                },
+                indonesian: {
+                    title: `<h1>TENTANG SAYA</h1> <h2>(about me)</h2>`,
+                    top: `Aku <strong>Bajra Gadha Panglima Balangga</strong>, tapi kebanyakan orang mengenalku sebagai <span id="meow">Labirhin</span>.<br> Aku mendapat nickname itu setelah aku menonton The Maze Runner, trus aku jadi suka labirin.<br>Aku lahir tahun 2006 di Indonesia, sekarang aku tinggal di Yogyakarta, Ulang tahun ku bersamaan dengan ulang tahun kota. Aku suka film dan animasi, tapi aku milih-milih kalo sama anime, aku suka anime klasik seperti Akira dan Doraemon.`,
+                    bottom: `Film kesukaanku, Bullet Train -- bukan film yang deep, tapi berhasil bikin lock in. Untuk animasi, Isle of Dogs punya tempat special untuk menginspirasi kecintaanku terhadap cerita tentang hewan yang bisa berbicara.<br>Aku suka musik dari waktu aku masih kecil. Aku mulai dari FL Studio, terpengaruh dari kesukaanku terhadap Dubstep dan artist seperti Eliminate. Setelah suara keras menjadi masalah di musik musikku, aku bertransisi untuk membuat musik dengan style soundtrack, menghargai mendalamnya dan bagaimana itu meningkatkan cerita tanpa harus berlebihan.<br>Aku bukanlah penggemar game, tapi aku suka sekali Drawing Attack di Roblox. Aku tidak sabar untuk menjelajahi musik, animasi, dan bercerita.<br>Terima kasih untuk mengenal sedikit hal tentang aku!`,
+                }
+            };
 
-        langSwitch.addEventListener("click", (event) => {
-            langDrop.classList.toggle("show");
-        });
+            langSwitch.addEventListener("click", (event) => {
+                langDrop.classList.toggle("show");
+            });
 
-        langDrop.addEventListener("click", (event) => {
-            const selChoice = event.target.closest("a");
-            if (!selChoice) return;
-            event.preventDefault();
+            langDrop.addEventListener("click", (event) => {
+                const selChoice = event.target.closest("a");
+                if (!selChoice) return;
+                event.preventDefault();
 
-            const lang = text[selChoice.dataset.value];
-            titleText.innerHTML = lang.title;
-            topText.innerHTML = lang.top;
-            bottomText.innerHTML = lang.bottom;
-            langDrop.classList.remove("show");
-        })
+                const lang = text[selChoice.dataset.value];
+                titleText.innerHTML = lang.title;
+                topText.innerHTML = lang.top;
+                bottomText.innerHTML = lang.bottom;
+                langDrop.classList.remove("show");
+            })
 
-        const move = document.getElementById("xenobotlittle");
-        let animOut;
+            const move = document.getElementById("xenobotlittle");
+            let animOut;
 
-        document.addEventListener("click", (event) => {
-            if (event.target.closest("#meow")) {
-                new Audio("{{ asset('sound/xeno3.mp3') }}").play();
-                const { clientX, clientY } = event;
-                if (!move) return;
-                clearTimeout(animOut);
-                move.classList.remove("animate")
-                void move.offsetWidth;
-                move.classList.add("animate");
-                move.style.display = "block";
-                move.style.left = `calc(${clientX}px - 20px)`;
-                move.style.top = `calc(${clientY}px - 40px)`;
-                animOut = setTimeout(() => {
-                    move.style.display = "none";
-                }, 500);
-            }
-        });
+            document.addEventListener("click", (event) => {
+                if (event.target.closest("#meow")) {
+                    new Audio("{{ asset('sound/xeno3.mp3') }}").play();
+                    const { clientX, clientY } = event;
+                    if (!move) return;
+                    clearTimeout(animOut);
+                    move.classList.remove("animate")
+                    void move.offsetWidth;
+                    move.classList.add("animate");
+                    move.style.display = "block";
+                    move.style.left = `calc(${clientX}px - 20px)`;
+                    move.style.top = `calc(${clientY}px - 40px)`;
+                    animOut = setTimeout(() => {
+                        move.style.display = "none";
+                    }, 500);
+                }
+            });
+        }
     </script>
 </x-layout>

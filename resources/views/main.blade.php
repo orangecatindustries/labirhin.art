@@ -169,155 +169,162 @@
     </section>
     <script src="{{ asset("js/canva.js") }}"></script>
     <script>
-        document.addEventListener('mousedown', function (event) {
-            if (event.target.classList.contains("btn")) {
-                const isClicked = document.querySelector('.btn.clicked');
-                if (isClicked && isClicked !== event.target) {
-                    isClicked.classList.remove('clicked');
-                    isClicked.classList.remove('hovering');
-                }
-                event.target.classList.add("clicked");
-
-                setTimeout(() => {
-                    if (event.target.classList.contains("clicked")) {
-                        event.target.classList.add("hovering");
+        {
+            document.addEventListener('mousedown', function (event) {
+                if (event.target.classList.contains("btn")) {
+                    const isClicked = document.querySelector('.btn.clicked');
+                    if (isClicked && isClicked !== event.target) {
+                        isClicked.classList.remove('clicked');
+                        isClicked.classList.remove('hovering');
                     }
-                }, 201);
-            }
-        });
+                    event.target.classList.add("clicked");
 
-        const animationLinks = [
-            "https://youtu.be/Y5hOaY8GwMY?si=QJ5UFIlyrKnYUVKZ",
-            "https://youtu.be/mNnNFEJ-6f8?si=pCfXgWymlDxrdyA0",
-            "https://youtu.be/oUMFNhB4dK8?si=t0jwgmwTcjFGfTeR"
-        ];
-        const musicLinks = [
-            "https://youtu.be/Vesh2adg2kI?si=tXeOJLAfvy2EnqWe",
-            "https://youtu.be/I0MUW5PIEno?si=YzI4jIOcUZjZhnkk",
-            "https://youtu.be/6dSgJIDNgbA?si=r2v3WdLgph3tqL37"
-        ];
-        const videoLinks = [
-            "https://youtu.be/zEls1QXNgV8?si=kC89S6U6hQsdEuGw",
-            "https://youtu.be/TwZo7bzVfoo?si=hcP1MUj5MtbObvhV",
-            "https://youtu.be/3MwTd8UIJTM?si=-gSnNHujc74nML4Z"
-        ];
-
-        const xenobotClick = document.querySelector(".xenobot-click");
-        let clicksCounted = 0;
-        const links = document.querySelectorAll(".links");
-        const btn = document.getElementById("btn");
-        const btn2 = document.getElementById("btn2");
-        const btn3 = document.getElementById("btn3");
-        const changable1 = document.getElementById("changable1");
-        const changable2 = document.getElementById("changable2");
-        const changable3 = document.getElementById("changable3");
-
-        xenobotClick.addEventListener("click", () => {
-            if (!xenobotClick) return;
-            clicksCounted++
-            if (clicksCounted >= 1) {
-                xenobotClick.classList.remove('clickedxeno');
-                void xenobotClick.offsetWidth;
-                xenobotClick.classList.add("clickedxeno");
-            }
-
-            if (clicksCounted >= 20) {
-                window.location.href = "https://maumakanapa.art/english/xenobot";
-            }
-        });
-
-        function swapContent(el, html) {
-            el.classList.add("fading");
-            setTimeout(() => {
-                el.innerHTML = html;
-                void el.offsetWidth;
-                el.classList.remove("fading");
-            }, 250);
-        }
-
-        btn3.addEventListener("mousedown", () => {
-            swapContent(changable1, '<img src="{{ asset("imgs/advertisement.webp") }}" alt=""><h2>TUGAS BAHASA INGGRIS</h2>');
-            swapContent(changable2, '<img src="{{ asset("imgs/mereka.webp") }}" alt=""><h2>MEREKA NYATA?</h2>');
-            swapContent(changable3, '<img src="{{ asset("imgs/blender.webp") }}" alt=""><h2>RGB LED Monitor Tutorial</h2>');
-            links.forEach((link, i) => { if (videoLinks[i]) link.href = videoLinks[i]; });
-        });
-
-        btn2.addEventListener("mousedown", () => {
-            swapContent(changable1, '<img src="{{ asset("imgs/fightover.webp") }}" alt=""><h2>Fight Over! Scene from MMA4</h2>');
-            swapContent(changable2, '<img src="{{ asset("imgs/thestarsarefalling.webp") }}" alt=""><h2>The Stars Are Falling</h2>');
-            swapContent(changable3, '<img src="{{ asset("imgs/revisionafterrevision.webp") }}" alt=""><h2>Revision After Revision</h2>');
-            links.forEach((link, i) => { if (animationLinks[i]) link.href = animationLinks[i]; });
-        });
-
-        btn.addEventListener("mousedown", () => {
-            swapContent(changable1, '<img src="{{ asset("imgs/newmenu.webp") }}" alt=""><h2>New Menu</h2>');
-            swapContent(changable2, '<img src="{{ asset("imgs/runaway.webp") }}" alt=""><h2>Runway of Catalog Horror</h2>');
-            swapContent(changable3, '<img src="{{ asset("imgs/STOP.webp") }}" alt=""><h2>STOP</h2>');
-            links.forEach((link, i) => { if (musicLinks[i]) link.href = musicLinks[i]; });
-        });
-
-        !(function (d) {
-            var itemClassName = "carousel",
-                items = d.getElementsByClassName(itemClassName),
-                totalItems = items.length,
-                slide = 0,
-                moving = true;
-
-            function setInitialClasses() {
-                items[totalItems - 1].classList.add("prev");
-                items[0].classList.add("active");
-                items[1].classList.add("next");
-            }
-
-            function setEventListeners() {
-                d.getElementsByClassName('carousel-next')[0].addEventListener('click', moveNext);
-                d.getElementsByClassName('carousel-prev')[0].addEventListener('click', movePrev);
-            }
-
-            function moveNext() {
-                if (!moving) {
-                    slide = (slide === totalItems - 1) ? 0 : slide + 1;
-                    moveCarouselTo(slide);
+                    setTimeout(() => {
+                        if (event.target.classList.contains("clicked")) {
+                            event.target.classList.add("hovering");
+                        }
+                    }, 201);
                 }
+            });
+
+            const animationLinks = [
+                "https://youtu.be/Y5hOaY8GwMY?si=QJ5UFIlyrKnYUVKZ",
+                "https://youtu.be/mNnNFEJ-6f8?si=pCfXgWymlDxrdyA0",
+                "https://youtu.be/oUMFNhB4dK8?si=t0jwgmwTcjFGfTeR"
+            ];
+            const musicLinks = [
+                "https://youtu.be/Vesh2adg2kI?si=tXeOJLAfvy2EnqWe",
+                "https://youtu.be/I0MUW5PIEno?si=YzI4jIOcUZjZhnkk",
+                "https://youtu.be/6dSgJIDNgbA?si=r2v3WdLgph3tqL37"
+            ];
+            const videoLinks = [
+                "https://youtu.be/zEls1QXNgV8?si=kC89S6U6hQsdEuGw",
+                "https://youtu.be/TwZo7bzVfoo?si=hcP1MUj5MtbObvhV",
+                "https://youtu.be/3MwTd8UIJTM?si=-gSnNHujc74nML4Z"
+            ];
+
+            const xenobotClick = document.querySelector(".xenobot-click");
+            let clicksCounted = 0;
+            const links = document.querySelectorAll(".links");
+            const btn = document.getElementById("btn");
+            const btn2 = document.getElementById("btn2");
+            const btn3 = document.getElementById("btn3");
+            const changable1 = document.getElementById("changable1");
+            const changable2 = document.getElementById("changable2");
+            const changable3 = document.getElementById("changable3");
+
+            if (xenobotClick)
+                xenobotClick.addEventListener("click", () => {
+                    if (!xenobotClick) return;
+                    clicksCounted++
+                    if (clicksCounted >= 1) {
+                        xenobotClick.classList.remove('clickedxeno');
+                        void xenobotClick.offsetWidth;
+                        xenobotClick.classList.add("clickedxeno");
+                    }
+
+                    if (clicksCounted >= 20) {
+                        window.location.href = "https://maumakanapa.art/english/xenobot";
+                    }
+                });
+
+            function swapContent(el, html) {
+                el.classList.add("fading");
+                setTimeout(() => {
+                    el.innerHTML = html;
+                    void el.offsetWidth;
+                    el.classList.remove("fading");
+                }, 250);
             }
 
-            function movePrev() {
-                if (!moving) {
-                    slide = (slide === 0) ? totalItems - 1 : slide - 1;
-                    moveCarouselTo(slide);
+            if (btn3)
+                btn3.addEventListener("mousedown", () => {
+                    swapContent(changable1, '<img src="{{ asset("imgs/advertisement.webp") }}" alt=""><h2>TUGAS BAHASA INGGRIS</h2>');
+                    swapContent(changable2, '<img src="{{ asset("imgs/mereka.webp") }}" alt=""><h2>MEREKA NYATA?</h2>');
+                    swapContent(changable3, '<img src="{{ asset("imgs/blender.webp") }}" alt=""><h2>RGB LED Monitor Tutorial</h2>');
+                    links.forEach((link, i) => { if (videoLinks[i]) link.href = videoLinks[i]; });
+                });
+
+            if (btn2)
+                btn2.addEventListener("mousedown", () => {
+                    swapContent(changable1, '<img src="{{ asset("imgs/fightover.webp") }}" alt=""><h2>Fight Over! Scene from MMA4</h2>');
+                    swapContent(changable2, '<img src="{{ asset("imgs/thestarsarefalling.webp") }}" alt=""><h2>The Stars Are Falling</h2>');
+                    swapContent(changable3, '<img src="{{ asset("imgs/revisionafterrevision.webp") }}" alt=""><h2>Revision After Revision</h2>');
+                    links.forEach((link, i) => { if (animationLinks[i]) link.href = animationLinks[i]; });
+                });
+
+            if (btn)
+                btn.addEventListener("mousedown", () => {
+                    swapContent(changable1, '<img src="{{ asset("imgs/newmenu.webp") }}" alt=""><h2>New Menu</h2>');
+                    swapContent(changable2, '<img src="{{ asset("imgs/runaway.webp") }}" alt=""><h2>Runway of Catalog Horror</h2>');
+                    swapContent(changable3, '<img src="{{ asset("imgs/STOP.webp") }}" alt=""><h2>STOP</h2>');
+                    links.forEach((link, i) => { if (musicLinks[i]) link.href = musicLinks[i]; });
+                });
+
+            !(function (d) {
+                var itemClassName = "carousel",
+                    items = d.getElementsByClassName(itemClassName),
+                    totalItems = items.length,
+                    slide = 0,
+                    moving = true;
+
+                function setInitialClasses() {
+                    items[totalItems - 1].classList.add("prev");
+                    items[0].classList.add("active");
+                    items[1].classList.add("next");
                 }
-            }
 
-            function disableInteraction() {
-                moving = true;
-                setTimeout(function () { moving = false; }, 100);
-            }
-
-            function moveCarouselTo(slide) {
-                if (moving) return;
-                disableInteraction();
-                var prev = (slide - 1 + totalItems) % totalItems,
-                    next = (slide + 1) % totalItems;
-                for (var i = 0; i < totalItems; i++) {
-                    items[i].className = itemClassName;
+                function setEventListeners() {
+                    d.getElementsByClassName('carousel-next')[0].addEventListener('click', moveNext);
+                    d.getElementsByClassName('carousel-prev')[0].addEventListener('click', movePrev);
                 }
-                items[prev].className = itemClassName + " prev";
-                items[slide].className = itemClassName + " active";
-                items[next].className = itemClassName + " next";
+
+                function moveNext() {
+                    if (!moving) {
+                        slide = (slide === totalItems - 1) ? 0 : slide + 1;
+                        moveCarouselTo(slide);
+                    }
+                }
+
+                function movePrev() {
+                    if (!moving) {
+                        slide = (slide === 0) ? totalItems - 1 : slide - 1;
+                        moveCarouselTo(slide);
+                    }
+                }
+
+                function disableInteraction() {
+                    moving = true;
+                    setTimeout(function () { moving = false; }, 100);
+                }
+
+                function moveCarouselTo(slide) {
+                    if (moving) return;
+                    disableInteraction();
+                    var prev = (slide - 1 + totalItems) % totalItems,
+                        next = (slide + 1) % totalItems;
+                    for (var i = 0; i < totalItems; i++) {
+                        items[i].className = itemClassName;
+                    }
+                    items[prev].className = itemClassName + " prev";
+                    items[slide].className = itemClassName + " active";
+                    items[next].className = itemClassName + " next";
+                }
+
+                function initCarousel() {
+                    setInitialClasses();
+                    setEventListeners();
+                    moving = false;
+                }
+
+                initCarousel();
+
+            }(document));
+
+            function erika() {
+                window.location.href = "/imgs/erika_dance.webp";
             }
 
-            function initCarousel() {
-                setInitialClasses();
-                setEventListeners();
-                moving = false;
-            }
-
-            initCarousel();
-
-        }(document));
-
-        function erika() {
-            window.location.href = "/imgs/erika_dance.webp";
         }
 
     </script>
