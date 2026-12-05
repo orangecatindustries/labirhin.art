@@ -302,8 +302,8 @@ header a {
     left: 12%;
     display: flex;
     align-items: center;
-    bottom: 10%;
-    gap: 10px;
+    bottom: 12%;
+    gap: 5px;
 }
 
 .main-text h1,
@@ -333,7 +333,7 @@ header a {
 }
 
 .main-text img {
-    height: 2.6vw;
+    height: 3.3vw;
 }
 
 .main-text a {
@@ -501,7 +501,6 @@ header a {
 }
 
 .changables h2 {
-    display: none;
     opacity: 0;
     transition: 0.2s;
     position: absolute;
@@ -510,6 +509,7 @@ header a {
     left: 0;
     right: 0;
     text-align: center;
+    user-select: none;
 }
 
 .carousel-con a {

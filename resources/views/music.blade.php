@@ -47,6 +47,10 @@
     </section>
     <section id="music-section">
         <div class="music-wrap reusables">
+            <div class="gradients">
+                <div class="box1"></div>
+                <div class="box2"></div>
+            </div>
             <div class="music-wrap-wrap">
                 <div class="first-column music-column">
                     <div class="wrapped-music">

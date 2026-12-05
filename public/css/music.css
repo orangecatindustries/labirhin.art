@@ -20,6 +20,35 @@
     align-items: center;
 }
 
+.gradients {
+    position: absolute;
+    filter: blur(150px);
+    justify-content: space-between;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    top: 25%;
+}
+
+.box1,
+.box2 {
+    position: absolute;
+    height: 350px;
+    width: 350px;
+    opacity: 0.4;
+    background-color: orangered;
+}
+
+.box1 {
+    top: 30%;
+}
+
+.box2 {
+    top: -20%;
+    right: 0%;
+}
+
 .music-wrap-wrap,
 .music-info {
     border-radius: var(--main-border-radius);
@@ -127,10 +156,6 @@
 
     .info-content h1 {
         margin: 0;
-    }
-
-    .reusables {
-        width: 75%;
     }
 
     .music-info h3 {

@@ -163,12 +163,13 @@ a {
         margin: 0;
     }
 
-    .reusables {
-        width: 75%;
+    .wrapped {
+        width: 100%;
     }
 
     .animations-wrap {
         flex-direction: column;
+        gap: 30px;
     }
 
     .wrapped-wrap img {
