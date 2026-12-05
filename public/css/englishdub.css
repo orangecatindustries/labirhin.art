@@ -23,7 +23,7 @@
 
 .video-wrap {
     position: absolute;
-    inset: 30px;
+    inset: clamp(16px, 2vw, 2em);
     border-radius: var(--main-border-radius);
     overflow: hidden;
     z-index: 0;

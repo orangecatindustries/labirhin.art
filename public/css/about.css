@@ -39,7 +39,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 3em;
+    padding: clamp(16px, 2vw, 2em);
     border-radius: var(--main-border-radius);
     box-shadow: rgba(0, 0, 0, 0.5) 0 0 4px;
     border: 1px solid var(--main-border-color);

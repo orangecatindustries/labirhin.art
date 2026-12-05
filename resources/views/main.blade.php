@@ -16,17 +16,21 @@
                     alt=""></video>
                 <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
                 <div class="main-text">
-                    <a href="">
-                        <h1 class="t1">ART</h1>
-                    </a>
-                    <a href="/music">
-                        <h1 class="t2">MUSIC</h1>
-                    </a>
-                    <a href="/animation">
-                        <h3 class="t3">ANIMATION</h3>
-                    </a>
-                    <img src="{{  asset('imgs/markiplier.webp') }}" alt="">
-                    <p class="t4">CREATOR OF ‘MAU MAKAN APA?’ COMIC, SOUNDTRACK & SERIES</p>
+                    <div class="main-top-text">
+                        <a href="">
+                            <h1 class="t1">ART</h1>
+                        </a>
+                        <a href="/music">
+                            <h1 class="t2">MUSIC</h1>
+                        </a>
+                        <a href="/animation">
+                            <h3 class="t3">ANIMATION</h3>
+                        </a>
+                    </div>
+                    <div class="main-bottom-text">
+                        <img src="{{  asset('imgs/markiplier.webp') }}" alt="">
+                        <p class="t4">CREATOR OF ‘MAU MAKAN APA?’ COMIC, SOUNDTRACK & SERIES</p>
+                    </div>
                 </div>
                 <div class="sorbitol-img">
                     <img src="{{  asset('imgs/SORBITOL.webp') }}" alt="">

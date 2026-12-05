@@ -18,8 +18,13 @@
     font-weight: 400;
 }
 
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+
 :root {
-    --header-size: clamp(60px, 7vw, 160px);
+    --header-size: clamp(52px, 6.5vw, 160px);
     --main-orange-color: rgba(255, 151, 32, 1);
     --main-border-color: rgb(83, 83, 83);
     --main-border-radius: 18px;
@@ -257,7 +262,7 @@ header a {
     width: 68%;
     max-width: 1600px;
     height: 40%;
-    padding: 2em;
+    padding: clamp(16px, 2vw, 2em);
     border-radius: var(--main-border-radius);
     box-shadow: rgba(0, 0, 0, 0.5) 0 0 4px;
     border: 1px solid var(--main-border-color);
@@ -286,6 +291,21 @@ header a {
     filter: blur(40px);
 }
 
+.main-top-text {
+    position: absolute;
+    left: 12%;
+    top: 16%;
+}
+
+.main-bottom-text {
+    position: absolute;
+    left: 12%;
+    display: flex;
+    align-items: center;
+    bottom: 10%;
+    gap: 10px;
+}
+
 .main-text h1,
 .main-text h2,
 .main-text p {
@@ -303,8 +323,6 @@ header a {
 
 .main-text p {
     font-size: clamp(12px, 1.1vw, 26px);
-    position: absolute;
-    left: 25%;
     font-weight: 700;
     text-shadow: 2px 4px 3px rgba(0, 0, 0, 0.3);
     font-family: "Labirhin", sans-serif;
@@ -315,37 +333,11 @@ header a {
 }
 
 .main-text img {
-    position: absolute;
-    top: 78%;
-    left: 12%;
-    height: 10%;
-}
-
-.t1,
-.t2,
-.t3 {
-    position: absolute;
-    left: 12%;
+    height: 2.6vw;
 }
 
 .main-text a {
     text-decoration: none;
-}
-
-.t1 {
-    top: 14%;
-}
-
-.t2 {
-    top: 35%;
-}
-
-.t3 {
-    top: 56%;
-}
-
-.t4 {
-    top: 78%;
 }
 
 .sorbitol-img {
@@ -408,6 +400,9 @@ header a {
     background-color: #1b1b1dc4;
     position: relative;
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.4s ease;
 }
 
 .buttons {
@@ -421,9 +416,9 @@ header a {
 #skip-loading-button,
 .donations-button,
 .info-buttons {
-    padding: .55rem 1rem;
+    padding: 0.45rem 0.8rem;
     border-radius: 12px;
-    font-size: clamp(16px, 1vw, 20px);
+    font-size: clamp(14px, 1vw, 20px);
     transition: 0.2s;
     box-shadow: rgba(255, 151, 32, 0.2) 0px 0px 12px;
     color: white;
@@ -456,7 +451,7 @@ header a {
 
 .button-area h2 {
     font-family: "Indie Flower", cursive;
-    font-size: 2.2rem;
+    font-size: clamp(16px, 3vw, 2.2rem);
     text-align: center;
     margin: 20px;
     text-shadow: rgba(0, 0, 0, 1) 0px 0px 15px;
@@ -467,20 +462,12 @@ header a {
     animation: pulsating-shadow alternate infinite 5s;
 }
 
-.content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    transition: 0.4s ease;
-}
-
 .carousel-con {
     display: flex;
     flex-direction: row
 }
 
 .changables {
-    width: 20vw;
     max-width: 426px;
     max-height: 240px;
     height: 12vw;
@@ -542,12 +529,10 @@ header a {
 }
 
 .patreon-support {
-    max-width: 260px;
     max-height: 75px;
     margin-top: 25px;
     transition: 0.2s;
-    width: 33vw;
-    height: 9vw;
+    height: 5.6vw;
 }
 
 .patreon-support:hover {
@@ -942,8 +927,7 @@ header a {
     color: white;
     font-size: var(--header-size);
     text-shadow: 2px 4px 3px rgba(0, 0, 0, 0.8);
-    margin-bottom: 30px;
-    margin-top: -4px;
+    margin: 12px 0px 12px;
 }
 
 .community-text img {
@@ -1175,8 +1159,8 @@ b.unblurred {
     }
 
     .logo2 {
-        width: 40px;
-        height: 40px;
+        width: 48px;
+        height: 48px;
         padding: .15rem;
     }
 
@@ -1188,12 +1172,12 @@ b.unblurred {
 
     .hamburgermenu {
         display: flex;
-        width: 40px;
-        height: 40px;
+        width: 48px;
+        height: 48px;
     }
 
     .hamburgermenu img {
-        height: 20px;
+        height: 25px;
         margin-top: 0;
         user-select: none;
     }
@@ -1273,12 +1257,10 @@ b.unblurred {
         font-size: clamp(36px, 14vw, 160px);
     }
 
-    .t1,
-    .t2,
-    .t3,
-    .main-text img,
-    .main-text p {
+    .main-top-text, .main-bottom-text {
+        text-align: center;
         position: unset;
+        flex-direction: column;
     }
 
     .main-text p {
@@ -1617,8 +1599,8 @@ b.unblurred {
     }
 
     .logo2 {
-        width: 40px;
-        height: 40px;
+        width: 48px;
+        height: 48px;
         padding: .15rem;
     }
 
@@ -1630,12 +1612,12 @@ b.unblurred {
 
     .hamburgermenu {
         display: flex;
-        width: 40px;
-        height: 40px;
+        width: 48px;
+        height: 48px;
     }
 
     .hamburgermenu img {
-        height: 20px;
+        height: 25px;
         margin-top: 0;
         user-select: none;
     }
@@ -1659,9 +1641,13 @@ b.unblurred {
         max-height: 322px;
     }
 
-    .main-text {
-        align-items: baseline;
+    .main-top-text, .main-bottom-text {
+        text-align: left;
         left: 10%;
+    }
+
+    .main-bottom-text {
+        align-items: flex-start;
     }
 
     .main-text h1,
@@ -1669,10 +1655,16 @@ b.unblurred {
         font-size: 12vw;
     }
 
+    .main-text {
+        align-items: flex-start;
+        text-align: unset;
+        left: 10%;
+    }
+
     .main-text p {
         width: 275px;
-        text-align: left;
         font-size: 22px;
+        text-align: left;
     }
 
     .sorbitol-img {
