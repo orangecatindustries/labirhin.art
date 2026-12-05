@@ -49,7 +49,7 @@
         </div>
         <div class="reusables english-actors">
             <div class="actors-wrap">
-                <h3 class="starring-text">STARRING:</h3>
+                <h2 class="starring-text">STARRING:</h2>
                 <div class="column-wrap">
                     <div class="first-column">
                         <a href="https://case.dog">
@@ -102,7 +102,7 @@
                     <a href="https://ko-fi.com/awoominatirecords"><button class="donations-button">Donate for the
                             voices!</button></a>
                     <h3>
-                        IF YOU ENJOY WHAT YOU SEE!</h3>
+                        IF YOU ENJOY<br>WHAT YOU SEE!</h3>
                     <img src="{{ asset("imgs/xenobot 2.webp") }}" alt="">
                 </div>
             </div>

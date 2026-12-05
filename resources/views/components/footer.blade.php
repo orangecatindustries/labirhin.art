@@ -25,9 +25,7 @@
         <img class="together" src="{{ asset("imgs/footer-down.png") }}" alt="">
     </div>
     <div class="footer-nav">
-        <div class="footer-text">
             <h3 style="margin-top: 20px;">check out the socials!</h3>
-        </div>
         <div class="ext-links">
             @foreach ($groups as $i => $group)
                 <div class="{{ $classes[$i] }}">

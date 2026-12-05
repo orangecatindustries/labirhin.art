@@ -23,9 +23,12 @@
 .music-wrap {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 1vw;
+    justify-content: space-between;
     position: relative;
+}
+
+.music-wrap {
+    gap: unset;
 }
 
 .gradients {
@@ -140,8 +143,10 @@ a {
 
 .video-column {
     display: flex;
-    justify-content: space-between;
     gap: 48px;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
 }
 
 .info-wrap h2 {
