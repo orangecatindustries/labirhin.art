@@ -95,7 +95,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 2rem;
+    margin: 1rem;
 }
 
 .wrap-first {
@@ -272,7 +272,7 @@ span {
     }
 
     .background-video {
-        max-width: 77vw;
+        width: 100%;
     }
 
     .hanging-gix {
@@ -343,17 +343,16 @@ span {
 
     .main-about {
         padding: 1.5em;
+        width: 90%;
     }
 
     .wrap-first {
         flex-direction: column;
     }
 
-    .info {
-        width: 60vw;
+    .info, .info2 {
+        width: 100%;
+        padding: 0em 0.8em 0em 0.8em;
     }
 
-    .info2 {
-        width: 60vw;
-    }
 }
