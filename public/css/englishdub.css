@@ -8,6 +8,7 @@
 
 .reusables {
     margin-top: 3rem;
+    padding: clamp(16px, 2vw, 2em);
 }
 
 .video {

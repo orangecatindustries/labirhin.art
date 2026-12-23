@@ -286,6 +286,10 @@ header a {
     overflow: hidden;
 }
 
+.video {
+    padding: clamp(16px, 2vw, 2em);
+}
+
 .video video,
 .canvas {
     width: 100%;
@@ -1122,13 +1126,10 @@ b.unblurred {
 }
 
 @media screen and (max-width: 800px) {
-    body {
-    }
-
     #page-content {
         width: 90%;
-        max-width: none;
-        min-width: none;
+        max-width: unset !important;
+        min-width: auto !important;
     }
 
     .main-nav {

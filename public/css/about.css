@@ -91,9 +91,6 @@
     padding: 0em 1.5em 0em 1.5em;
 }
 
-.info {
-}
-
 .text-again {
     display: flex;
     flex-direction: column;
@@ -250,7 +247,7 @@ span {
     }
 
     .background-video {
-        max-width: 77vw;
+        width: 100%;
     }
 
     .hanging-gix {
@@ -270,6 +267,10 @@ span {
 
     #langswitch {
         font-size: 16px;
+    }
+
+    .main-info {
+        padding: 0.8em;
     }
 
     .langdrop {
@@ -320,18 +321,19 @@ span {
     }
 
     .main-about {
-        padding: 1.5em;
+        padding: 0.8em;
+        width: 100%;
     }
 
     .wrap-first {
         flex-direction: column;
     }
 
-    .info {
-        width: 60vw;
+    .info, .info2 {
+        width: 100%;
     }
 
     .info2 {
-        width: 60vw;
+        margin-top: 1em;
     }
 }
