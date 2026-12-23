@@ -24,7 +24,7 @@
 
 
 :root {
-    --header-size: clamp(52px, 6.5vw, 160px);
+    --header-size: clamp(52px, 6.5vw, 142px);
     --main-orange-color: rgba(255, 151, 32, 1);
     --main-border-color: rgb(83, 83, 83);
     --main-border-radius: 18px;
@@ -334,6 +334,7 @@ header a {
 
 .main-text img {
     height: 3.3vw;
+    max-height: 82px;
 }
 
 .main-text a {
