@@ -99,7 +99,7 @@
             </div>
             <div class="donations-wrap">
                 <div class="wrappy-wrap">
-                    <a href="https://ko-fi.com/awoominatirecords"><button class="donations-button">Donate for the
+                    <a href="https://ko-fi.com/awoominatirecords"><button class="donations-button button-styling">Donate for the
                             voices!</button></a>
                     <h3>
                         IF YOU ENJOY<br>WHAT YOU SEE!</h3>

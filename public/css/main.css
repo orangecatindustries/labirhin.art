@@ -175,15 +175,8 @@ header a {
     }
 }
 
-.logo,
-.logo2,
-.btn,
-.changables,
-.logo-foot,
-.hamburgermenu,
-#skip-loading-button,
-.donations-button,
-.info-buttons {
+.button-styling,
+.changables {
     padding: .15rem;
     background-color: var(--main-background-color);
     border-radius: 12px;
@@ -199,13 +192,17 @@ header a {
     transition: 0.2s;
 }
 
+.button-styling:active {
+    transform: scale(0.95) !important;
+}
+
 .hamburgermenu {
     display: none;
 }
 
 .logo2:hover {
     background-color: #3b3b3b;
-    transform: scale(1.03);
+    transform: scale(1.05);
     transition: 0.2s;
 }
 
@@ -213,6 +210,11 @@ header a {
     padding: .55rem .55rem 1rem .55rem;
     background-color: #3b3b3b;
     transition: 0.2s;
+}
+
+.logo2:active, .logo:active {
+    transform: scale(0.95);
+    background-color: #6f6f6f;
 }
 
 .logo img,
@@ -445,6 +447,10 @@ header a {
     background-color: var(--main-orange-color);
 }
 
+.btn:active {
+    transform: scale(0.95);
+}
+
 .btn.hovering {
     background-color: var(--main-orange-color);
 }
@@ -529,6 +535,10 @@ header a {
     transform: scale(1.02);
     transition: 0.2s;
     border-color: rgb(100, 100, 100);
+}
+
+.changables:active {
+    transform: scale(0.95);
 }
 
 .changables:hover h2 {

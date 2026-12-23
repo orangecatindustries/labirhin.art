@@ -48,10 +48,10 @@
                 <div class="button-area">
                     <h2>Check out Labirhin's work here!</h2>
                     <div class="buttons">
-                        <button class="btn" id="btn">Music</button>
+                        <button class="btn button-styling" id="btn">Music</button>
                         <div class="sec-column">
-                            <button class="btn" id="btn2">Animations</button>
-                            <button class="btn" id="btn3">Videos</button>
+                            <button class="btn button-styling" id="btn2">Animations</button>
+                            <button class="btn button-styling" id="btn3">Videos</button>
                         </div>
                     </div>
                 </div>
@@ -59,19 +59,25 @@
                     <a class="links" href="https://youtu.be/Y5hOaY8GwMY?si=QJ5UFIlyrKnYUVKZ">
                         <div id="changable1" class="changables change1">
                             <img src="{{ asset("imgs/fightover.webp") }}" alt="">
-                            <h2>Fight Over! Scene from MMA4</h2>
+                            <div class="text-preview">
+                                <h2>Fight Over! Scene from MMA4</h2>
+                            </div>
                         </div>
                     </a>
                     <a class="links" href="https://youtu.be/mNnNFEJ-6f8?si=pCfXgWymlDxrdyA0">
                         <div id="changable2" class="changables change2">
                             <img src="{{ asset("imgs/thestarsarefalling.webp") }}" alt="">
-                            <h2>The Stars Are Falling</h2>
+                            <div class="text-preview">
+                                <h2>The Stars Are Falling</h2>
+                            </div>
                         </div>
                     </a>
                     <a class="links" href="https://youtu.be/oUMFNhB4dK8?si=t0jwgmwTcjFGfTeR">
                         <div id="changable3" class="changables change3">
                             <img src="{{ asset("imgs/revisionafterrevision.webp") }}" alt="">
-                            <h2>Revision After Revision</h2>
+                            <div class="text-preview">
+                                <h2>Revision After Revision</h2>
+                            </div>
                         </div>
                     </a>
                 </div>
@@ -174,23 +180,6 @@
     <script src="{{ asset("js/canva.js") }}"></script>
     <script>
         {
-            document.addEventListener('mousedown', function (event) {
-                if (event.target.classList.contains("btn")) {
-                    const isClicked = document.querySelector('.btn.clicked');
-                    if (isClicked && isClicked !== event.target) {
-                        isClicked.classList.remove('clicked');
-                        isClicked.classList.remove('hovering');
-                    }
-                    event.target.classList.add("clicked");
-
-                    setTimeout(() => {
-                        if (event.target.classList.contains("clicked")) {
-                            event.target.classList.add("hovering");
-                        }
-                    }, 201);
-                }
-            });
-
             const animationLinks = [
                 "https://youtu.be/Y5hOaY8GwMY?si=QJ5UFIlyrKnYUVKZ",
                 "https://youtu.be/mNnNFEJ-6f8?si=pCfXgWymlDxrdyA0",

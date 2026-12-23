@@ -27,13 +27,13 @@
                     <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/postertsrf.jpg") }}" alt="">
                     <div class="info-wrap">
                         <a href="https://letterboxd.com/film/the-stars-are-falling/">
-                            <div class="info-buttons">Letterboxd</div>
+                            <div class="info-buttons button-styling">Letterboxd</div>
                         </a>
                         <a href="https://www.imdb.com/title/tt34613483/?ref_=nm_knf_t_3">
-                            <div class="info-buttons">IMDB</div>
+                            <div class="info-buttons button-styling">IMDB</div>
                         </a>
                         <a href="/music">
-                            <div class="info-buttons">Sound Tracks</div>
+                            <div class="info-buttons button-styling">Sound Tracks</div>
                         </a>
                     </div>
                 </div>
@@ -44,13 +44,13 @@
                     <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/postermma.jpg") }}" alt="">
                     <div class="info-wrap">
                         <a href="https://www.youtube.com/watch?v=KxKA8qY0Shs">
-                            <div class="info-buttons">Trailer</div>
+                            <div class="info-buttons button-styling">Trailer</div>
                         </a>
                         <a href="https://www.imdb.com/title/tt37536894/?ref_=nm_knf_t_2">
-                            <div class="info-buttons">IMDB</div>
+                            <div class="info-buttons button-styling">IMDB</div>
                         </a>
                         <a href="/music">
-                            <div class="info-buttons">Sound Tracks</div>
+                            <div class="info-buttons button-styling">Sound Tracks</div>
                         </a>
                     </div>
                 </div>
@@ -61,13 +61,13 @@
                     <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/posterrar.png") }}" alt="">
                     <div class="info-wrap">
                         <a href="https://letterboxd.com/film/revision-after-revision/">
-                            <div class="info-buttons">Letterboxd</div>
+                            <div class="info-buttons button-styling">Letterboxd</div>
                         </a>
                         <a href="https://www.imdb.com/title/tt37536912/?ref_=nm_knf_t_1">
-                            <div class="info-buttons">IMBD</div>
+                            <div class="info-buttons button-styling">IMBD</div>
                         </a>
                         <a href="/music">
-                            <div class="info-buttons">Sound Tracks</div>
+                            <div class="info-buttons button-styling">Sound Tracks</div>
                         </a>
                     </div>
                 </div>
@@ -88,10 +88,10 @@
                         <div class="info-wrap">
                             <h2>NEW MENU</h2>
                                 <a href="">
-                                    <div class="info-buttons">Youtube</div>
+                                    <div class="info-buttons button-styling">Youtube</div>
                                 </a>
                                 <a href="">
-                                    <div class="info-buttons">Music</div>
+                                    <div class="info-buttons button-styling">Music</div>
                                 </a>
                         </div>
                     </div>
@@ -100,10 +100,10 @@
                         <div class="info-wrap">
                             <h2>STOP</h2>
                                 <a href="">
-                                    <div class="info-buttons">Youtube</div>
+                                    <div class="info-buttons button-styling">Youtube</div>
                                 </a>
                                 <a href="">
-                                    <div class="info-buttons">Music</div>
+                                    <div class="info-buttons button-styling">Music</div>
                                 </a>
                         </div>
                     </div>
@@ -114,10 +114,10 @@
                         <div class="info-wrap">
                             <h2>THE STARS<br>ARE FALLING</h2>
                                 <a href="">
-                                    <div class="info-buttons">Youtube</div>
+                                    <div class="info-buttons button-styling">Youtube</div>
                                 </a>
                                 <a href="">
-                                    <div class="info-buttons">Music</div>
+                                    <div class="info-buttons button-styling">Music</div>
                                 </a>
                         </div>
                     </div>
@@ -126,10 +126,10 @@
                         <div class="info-wrap">
                             <h2>SAHABAT<br>TERBAIK SEDUNIA</h2>
                                 <a href="">
-                                    <div class="info-buttons">Youtube</div>
+                                    <div class="info-buttons button-styling">Youtube</div>
                                 </a>
                                 <a href="">
-                                    <div class="info-buttons">Music</div>
+                                    <div class="info-buttons button-styling">Music</div>
                                 </a>
                         </div>
                     </div>

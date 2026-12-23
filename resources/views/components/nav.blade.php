@@ -34,17 +34,17 @@
         <div class="nav">
             <div class="main-nav">
                 <a href="/">
-                    <div class="logo2">
+                    <div class="logo2 button-styling">
                         <img class="labirhin" src="{{ asset('imgs/labiPoint.webp') }}" alt="">
                     </div>
                 </a>
                 <div class="navright">
-                    <div id="ham-expand" class="hamburgermenu">
+                    <div id="ham-expand" class="hamburgermenu button-styling">
                         <img src="{{ asset('svg/list.svg') }}" alt="">
                     </div>
                     @foreach ($links as [$href, $icon, $label])
                         <a href="{{ $href }}" alt="{{ $label }}">
-                            <div class="logo">
+                            <div class="logo button-styling">
                                 <img src="{{ asset("svg/{$icon}.svg") }}" alt="">
                                 <h2>{{ $label }}</h2>
                             </div>
