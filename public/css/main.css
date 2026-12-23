@@ -1,6 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
-
-@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+@font-face {
+    font-family: "Outfit";
+    src: url("fonts/outfit.ttf") format("truetype");
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+}
 
 @font-face {
     font-family: "Jaya";
@@ -24,7 +28,7 @@
 
 
 :root {
-    --header-size: clamp(52px, 6.5vw, 160px);
+    --header-size: clamp(52px, 6.5vw, 142px);
     --main-orange-color: rgba(255, 151, 32, 1);
     --main-border-color: rgb(83, 83, 83);
     --main-border-radius: 18px;
@@ -42,6 +46,14 @@ body {
     font-family: "Outfit", sans-serif;
     margin: 0;
     background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#page-content {
+    width: 70%;
+    max-width: 1600px;
 }
 
 /* essential loading */
@@ -167,15 +179,8 @@ header a {
     }
 }
 
-.logo,
-.logo2,
-.btn,
-.changables,
-.logo-foot,
-.hamburgermenu,
-#skip-loading-button,
-.donations-button,
-.info-buttons {
+.button-styling,
+.changables {
     padding: .15rem;
     background-color: var(--main-background-color);
     border-radius: 12px;
@@ -191,13 +196,17 @@ header a {
     transition: 0.2s;
 }
 
+.button-styling:active {
+    transform: scale(0.95) !important;
+}
+
 .hamburgermenu {
     display: none;
 }
 
 .logo2:hover {
     background-color: #3b3b3b;
-    transform: scale(1.03);
+    transform: scale(1.05);
     transition: 0.2s;
 }
 
@@ -205,6 +214,11 @@ header a {
     padding: .55rem .55rem 1rem .55rem;
     background-color: #3b3b3b;
     transition: 0.2s;
+}
+
+.logo2:active, .logo:active {
+    transform: scale(0.95);
+    background-color: #6f6f6f;
 }
 
 .logo img,
@@ -259,10 +273,10 @@ header a {
 .community-wrap,
 .reusables {
     margin-top: 2%;
-    width: 72%;
-    max-width: 1600px;
+    width: 100%;
     height: 40%;
     padding: clamp(16px, 2vw, 2em);
+    padding-top: 6px;
     border-radius: var(--main-border-radius);
     box-shadow: rgba(0, 0, 0, 0.5) 0 0 4px;
     border: 1px solid var(--main-border-color);
@@ -270,6 +284,10 @@ header a {
     position: relative;
     display: flex;
     overflow: hidden;
+}
+
+.video {
+    padding: clamp(16px, 2vw, 2em);
 }
 
 .video video,
@@ -334,6 +352,7 @@ header a {
 
 .main-text img {
     height: 3.3vw;
+    max-height: 82px;
 }
 
 .main-text a {
@@ -437,6 +456,10 @@ header a {
     background-color: var(--main-orange-color);
 }
 
+.btn:active {
+    transform: scale(0.95);
+}
+
 .btn.hovering {
     background-color: var(--main-orange-color);
 }
@@ -450,8 +473,8 @@ header a {
 }
 
 .button-area h2 {
-    font-family: "Indie Flower", cursive;
-    font-size: clamp(16px, 3vw, 2.2rem);
+    font-family: "Labirhin";
+    font-size: clamp(16px, 3vw, 2.6rem);
     text-align: center;
     margin: 20px;
     text-shadow: rgba(0, 0, 0, 1) 0px 0px 15px;
@@ -523,6 +546,10 @@ header a {
     border-color: rgb(100, 100, 100);
 }
 
+.changables:active {
+    transform: scale(0.95);
+}
+
 .changables:hover h2 {
     display: block;
     opacity: 1;
@@ -557,8 +584,7 @@ header a {
 
 .mma-logo {
     width: 60%;
-    margin-bottom: 3rem;
-    margin-top: 1rem;
+    margin: 45px 0px 55px;
     filter: drop-shadow(0px 0px 6px var(--main-orange-color));
 }
 
@@ -598,7 +624,7 @@ header a {
     transform-style: preserve-3d;
     overflow: hidden;
     padding: 1em;
-    background-color: rgb(28 28 28 / 71%);
+    background-color: rgb(0 0 0 / 66%);
     backdrop-filter: blur(8px) saturate(3.5);
     border-radius: var(--main-border-radius);
     border: 1px solid var(--main-border-color);
@@ -655,7 +681,7 @@ header a {
 .carousel-next {
     position: absolute;
     top: 50%;
-    padding: clamp(20px, 2.5vw, 1.6rem);
+    padding: clamp(20px, 2vw, 1.4rem);
     border-radius: 50%;
     cursor: pointer;
     z-index: 1001;
@@ -668,6 +694,10 @@ header a {
 .carousel-prev:hover,
 .carousel-next:hover {
     transform: scale(1.03) translateY(-50%);
+}
+
+.carousel-prev:active, .carousel-next:active {
+    transform: scale(0.95);
 }
 
 .carousel-prev {
@@ -739,6 +769,12 @@ header a {
 .mma-community-button:hover {
     transform: scale(1.03);
     cursor: pointer;
+}
+
+.mma-art-button:active,
+.mma-merch-button:active,
+.mma-community-button:active {
+    transform: scale(0.95);
 }
 
 .mma-guys-wrap {
@@ -1055,6 +1091,7 @@ footer {
     flex-direction: column;
     margin-top: 15rem;
     align-items: center;
+    width: 98%;
 }
 
 .footer-first,
@@ -1096,8 +1133,10 @@ b.unblurred {
 }
 
 @media screen and (max-width: 800px) {
-    body {
-        align-items: stretch;
+    #page-content {
+        width: 90%;
+        max-width: unset !important;
+        min-width: auto !important;
     }
 
     .main-nav {
@@ -1147,7 +1186,6 @@ b.unblurred {
         box-sizing: border-box;
         max-width: none;
         padding: 1rem;
-        width: 90vw;
     }
 
     header {
@@ -1303,7 +1341,7 @@ b.unblurred {
     }
 
     .button-area h2 {
-        font-size: 5.5vw;
+        font-size: 6.6vw;
     }
 
     .sec-column {
@@ -1544,10 +1582,6 @@ b.unblurred {
 }
 
 @media screen and (min-width: 500px) and (max-width: 800px) {
-    body {
-        align-items: stretch;
-    }
-
     .main-nav {
         display: flex;
         justify-content: space-between;
@@ -1644,6 +1678,15 @@ b.unblurred {
         align-items: center;
     }
 
+    .changables {
+        width: auto;
+        height: 16vw;
+    }
+
+    .carousel-con {
+        flex-direction: row;
+    }
+
     .nav {
         flex-direction: column;
         justify-content: flex-start;
@@ -1695,7 +1738,7 @@ b.unblurred {
     }
 
     .button-area h2 {
-        font-size: 6vw;
+        font-size: 5vw;
     }
 
     .merch-character img {

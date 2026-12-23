@@ -31,7 +31,7 @@
                 <div class="{{ $classes[$i] }}">
                     @foreach ($group as [$href, $icon])
                         <a href="{{ $href }}">
-                            <div class="logo-foot">
+                            <div class="logo-foot button-styling">
                                 <img src="{{ asset("svg/{$icon}.svg") }}" alt="">
                             </div>
                         </a>

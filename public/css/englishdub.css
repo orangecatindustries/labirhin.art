@@ -8,6 +8,7 @@
 
 .reusables {
     margin-top: 3rem;
+    padding: clamp(16px, 2vw, 2em);
 }
 
 .video {
@@ -18,7 +19,6 @@
     background: #232427;
     border: 1px solid var(--main-border-color);
     border-radius: var(--main-border-radius);
-    width: 72%;
 }
 
 .video-wrap {
