@@ -154,9 +154,9 @@
         <div class="eas-tiny">
             <p>FOR TECHNICAL ASSISTANCE PLEASE CONTACT AT LAURAH@MAUMAKANAPA.ART</p>
             <div class="eas-images">
-                <img class="jaya" src="{{ asset("imgs/jayaimage.png") }}" alt="">
+                <img class="jaya" src="{{ asset("imgs/jayaimage.webp") }}" alt="">
                 <div class="seperator"></div>
-                <img class="atomo" src="{{ asset("imgs/atomologo.png")}}" alt="">
+                <img class="atomo" src="{{ asset("imgs/atomologo.webp")}}" alt="">
             </div>
         </div>
     </div>

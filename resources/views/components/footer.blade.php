@@ -22,7 +22,7 @@
 <footer>
     <script src="{{ asset("js/reveal.js") }}"></script>
     <div class="footer-image">
-        <img class="together" src="{{ asset("imgs/footer-down.png") }}" alt="">
+        <img class="together" src="{{ asset("imgs/footer-down.webp") }}" alt="">
     </div>
     <div class="footer-nav">
             <h3 style="margin-top: 20px;">check out the socials!</h3>

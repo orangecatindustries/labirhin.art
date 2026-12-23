@@ -113,7 +113,7 @@
                         </div>
                     </div>
                     <div class="wrapped-music">
-                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/psychological-music.png") }}" alt="">
+                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/psychological-music.webp") }}" alt="">
                         <div class="music-info">
                             <div class="expand-button"><svg class="arrow-down" xmlns="http://www.w3.org/2000/svg"
                                     width="16" height="16" fill="currentColor" class="bi bi-chevron-down"
@@ -153,7 +153,7 @@
                 </div>
                 <div class="second-column music-column">
                     <div class="wrapped-music">
-                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/catastrophic-music.png") }}" alt="">
+                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/catastrophic-music.webp") }}" alt="">
                         <div class="music-info">
                             <div class="expand-button"><svg class="arrow-down" xmlns="http://www.w3.org/2000/svg"
                                     width="16" height="16" fill="currentColor" class="bi bi-chevron-down"
@@ -445,7 +445,7 @@
                         </div>
                     </div>
                     <div class="wrapped-music">
-                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/need-someone-music.png") }}" alt="">
+                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/need-someone-music.webp") }}" alt="">
                         <div class="music-info">
                             <div class="expand-button"><svg class="arrow-down" xmlns="http://www.w3.org/2000/svg"
                                     width="16" height="16" fill="currentColor" class="bi bi-chevron-down"
@@ -519,7 +519,7 @@
                         </div>
                     </div>
                     <div class="wrapped-music">
-                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/kandang-music.png") }}" alt="">
+                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/kandang-music.webp") }}" alt="">
                         <div class="music-info">
                             <div class="expand-button"><svg class="arrow-down" xmlns="http://www.w3.org/2000/svg"
                                     width="16" height="16" fill="currentColor" class="bi bi-chevron-down"
@@ -697,7 +697,7 @@
                 </div>
                 <div class="seventh-column music-column">
                     <div class="wrapped-music">
-                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/the-stars-music.png") }}" alt="">
+                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/the-stars-music.webp") }}" alt="">
                         <div class="music-info">
                             <div class="expand-button"><svg class="arrow-down" xmlns="http://www.w3.org/2000/svg"
                                     width="16" height="16" fill="currentColor" class="bi bi-chevron-down"

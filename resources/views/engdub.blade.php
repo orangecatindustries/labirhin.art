@@ -10,9 +10,9 @@
             </div>
             <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
             <div class="info-content">
-                <img class="engdubleft" src="{{ asset("imgs/engdubleft.png") }}" alt="">
+                <img class="engdubleft" src="{{ asset("imgs/engdubleft.webp") }}" alt="">
                 <h1>SUPPORT THE<br>OFFICIAL ENGLISH DUB!</h1>
-                <img class="engdubright" src="{{ asset("imgs/engdubright.png") }}" alt="">
+                <img class="engdubright" src="{{ asset("imgs/engdubright.webp") }}" alt="">
             </div>
         </div>
     </section>
@@ -32,7 +32,7 @@
                                 <h3><a href="">AWOOMINATI<br>RECORDS</a></h3>
                         </div>
                         <div class="info-image">
-                            <img src="{{ asset("imgs/awoominatirecords.png") }}" alt="">
+                            <img src="{{ asset("imgs/awoominatirecords.webp") }}" alt="">
                         </div>
                     </div>
                     <div class="second-info">
@@ -41,7 +41,7 @@
                                 <h3><a href="https://case.dog">CASE JACKAL<br>/ JP BAAS</a></h3>
                         </div>
                         <div class="info-image">
-                            <img src="{{ asset("imgs/imageCase.png") }}" alt="">
+                            <img src="{{ asset("imgs/imageCase.webp") }}" alt="">
                         </div>
                     </div>
                 </div>
@@ -127,7 +127,7 @@
                         their passion & contribution to the series!</p>
                 </div>
                 <div class="wrappy-wrap why-image">
-                    <img src="{{ asset("imgs/engdubright.png") }}" alt="">
+                    <img src="{{ asset("imgs/engdubright.webp") }}" alt="">
                 </div>
             </div>
         </div>

@@ -137,7 +137,7 @@
                 <div class="merch-promo">
                     <div class="merch-content-wrap">
                         <div class="merch-stuff">
-                            <img class="merch-promo-image" src="{{ asset("imgs/merchpromo.png") }}" alt="">
+                            <img class="merch-promo-image" src="{{ asset("imgs/merchpromo.webp") }}" alt="">
                             <div class="merch-button-area">
                                 <h2>CHECK OUT THE SHOP HERE!</h2>
                                 <a href="https://shop.labirhin.com" alt="Labirhin Shop Merchandise"><button
@@ -149,7 +149,7 @@
                         </div>
                     </div>
                     <div class="merch-preview">
-                        <img src="{{ asset("imgs/merch-bottom-stuff.png") }}" alt="">
+                        <img src="{{ asset("imgs/merch-bottom-stuff.webp") }}" alt="">
                     </div>
                 </div>
             </div>

@@ -11,7 +11,7 @@
                 <div class="main-info">
                     <div class="wrap-first">
                         <div class="hanging-gix">
-                            <img src="{{ asset("imgs/lobihold.png") }}" alt="">
+                            <img src="{{ asset("imgs/lobihold.webp") }}" alt="">
                         </div>
                         <div class="info">
                             <div class="text">

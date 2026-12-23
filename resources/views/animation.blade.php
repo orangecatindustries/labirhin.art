@@ -58,7 +58,7 @@
             <div class="rar wrapped">
                 <h2>REVISION<br>AFTER REVISION</h2>
                 <div class="rar-wrap wrapped-wrap">
-                    <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/posterrar.png") }}" alt="">
+                    <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/posterrar.webp") }}" alt="">
                     <div class="info-wrap">
                         <a href="https://letterboxd.com/film/revision-after-revision/">
                             <div class="info-buttons button-styling">Letterboxd</div>
