@@ -18,7 +18,6 @@
     background: #232427;
     border: 1px solid var(--main-border-color);
     border-radius: var(--main-border-radius);
-    width: 72%;
 }
 
 .video-wrap {

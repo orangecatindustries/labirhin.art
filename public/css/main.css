@@ -1099,7 +1099,12 @@ b.unblurred {
 
 @media screen and (max-width: 800px) {
     body {
-        align-items: stretch;
+    }
+
+    #page-content {
+        width: 90%;
+        max-width: none;
+        min-width: none;
     }
 
     .main-nav {
@@ -1149,7 +1154,6 @@ b.unblurred {
         box-sizing: border-box;
         max-width: none;
         padding: 1rem;
-        width: 90vw;
     }
 
     header {
