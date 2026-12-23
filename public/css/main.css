@@ -272,6 +272,7 @@ header a {
     width: 100%;
     height: 40%;
     padding: clamp(16px, 2vw, 2em);
+    padding-top: 6px;
     border-radius: var(--main-border-radius);
     box-shadow: rgba(0, 0, 0, 0.5) 0 0 4px;
     border: 1px solid var(--main-border-color);
@@ -575,8 +576,7 @@ header a {
 
 .mma-logo {
     width: 60%;
-    margin-bottom: 3rem;
-    margin-top: 1rem;
+    margin: 45px 0px 55px;
     filter: drop-shadow(0px 0px 6px var(--main-orange-color));
 }
 
@@ -673,7 +673,7 @@ header a {
 .carousel-next {
     position: absolute;
     top: 50%;
-    padding: clamp(20px, 2.5vw, 1.6rem);
+    padding: clamp(20px, 2vw, 1.4rem);
     border-radius: 50%;
     cursor: pointer;
     z-index: 1001;
@@ -686,6 +686,10 @@ header a {
 .carousel-prev:hover,
 .carousel-next:hover {
     transform: scale(1.03) translateY(-50%);
+}
+
+.carousel-prev:active, .carousel-next:active {
+    transform: scale(0.95);
 }
 
 .carousel-prev {
@@ -1557,7 +1561,6 @@ b.unblurred {
 
 @media screen and (min-width: 500px) and (max-width: 800px) {
     body {
-        align-items: stretch;
     }
 
     .main-nav {
@@ -1656,6 +1659,15 @@ b.unblurred {
         align-items: center;
     }
 
+    .changables {
+        width: auto;
+        height: 16vw;
+    }
+
+    .carousel-con {
+        flex-direction: row;
+    }
+
     .nav {
         flex-direction: column;
         justify-content: flex-start;
@@ -1707,7 +1719,7 @@ b.unblurred {
     }
 
     .button-area h2 {
-        font-size: 6vw;
+        font-size: 5vw;
     }
 
     .merch-character img {
