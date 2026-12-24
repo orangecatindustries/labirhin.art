@@ -58,14 +58,20 @@
     border: 1px solid var(--main-border-color);
     background-color: #1b1b1d96;
     backdrop-filter: blur(10px);
+    transform-origin: left center;
 }
 
-.hanging-gix img {
+.another-wrap-i-guess {
     height: 430px;
     border-radius: var(--main-border-radius);
     box-shadow: rgba(97, 86, 86, 0.5) 0 0 4px;
     border: 1px solid var(--main-border-color);
     background-color: #5a5a5a69;
+}
+
+.another-wrap-i-guess img {
+    height: 100%;
+    transform-origin: top;
 }
 
 .main-info {

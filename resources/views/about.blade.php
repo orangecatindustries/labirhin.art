@@ -11,7 +11,7 @@
                 <div class="main-info">
                     <div class="wrap-first">
                         <div class="hanging-gix">
-                            <img src="{{ asset("imgs/lobihold.webp") }}" alt="">
+                            <div class="another-wrap-i-guess"><img src="{{ asset("imgs/lobihold.webp") }}" alt=""></div>
                         </div>
                         <div class="info">
                             <div class="text">
@@ -68,6 +68,9 @@
         <img src="{{ asset("imgs/kepala_lobi.webp") }}" alt="">
     </div>
     <script src="{{ asset("js/canva.js") }}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/Draggable.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/InertiaPlugin.min.js"></script>
     <script>
         {
             const titleText = document.querySelector(".text-again")
@@ -125,6 +128,30 @@
                     }, 500);
                 }
             });
+
+            function initPendulum() {
+                gsap.registerPlugin(Draggable, InertiaPlugin);
+
+                Draggable.create(".hanging-gix img", {
+                    type: "rotation",
+                    transformOrigin: "top center",
+                    onPress: function () {
+                        gsap.killTweensOf(this.target);
+                    },
+                    onRelease: function () {
+                        const angle = Math.abs(gsap.getProperty(this.target, "rotation"));
+                        const dynamicDuration = gsap.utils.clamp(0.8, 4, angle / 25);
+
+                        gsap.to(this.target, {
+                            rotation: 0,
+                            duration: dynamicDuration,
+                            ease: "elastic.out(0.8, 0.2)"
+                        });
+                    }
+                });
+            }
         }
+
+        initPendulum();
     </script>
 </x-layout>
