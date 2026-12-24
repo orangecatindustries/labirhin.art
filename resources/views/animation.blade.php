@@ -6,7 +6,7 @@
     <section id="info-top">
         <div class="video">
             <div class="video-wrap">
-                <video src="{{ asset('imgs/visualloop.mov') }}" id="js-video" autoplay loop muted playsinline
+                <video src="{{ asset('imgs/visualloop.mp4') }}" id="js-video" autoplay loop muted playsinline
                     alt=""></video>
             </div>
             <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
