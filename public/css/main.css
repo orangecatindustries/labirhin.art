@@ -671,10 +671,12 @@ header a {
 
 .carousel.prev {
     transform: translateX(-100%);
+    pointer-events: none;
 }
 
 .carousel.next {
     transform: translateX(100%);
+    pointer-events: none;
 }
 
 .carousel-prev,
@@ -698,6 +700,7 @@ header a {
 
 .carousel-prev:active, .carousel-next:active {
     transform: scale(0.95);
+    transform: translateY(-50%);
 }
 
 .carousel-prev {
