@@ -84,7 +84,7 @@
             <div class="music-video-wrap wrapped">
                 <div class="first-videos video-column">
                     <div class="newmenu-video">
-                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/newmenu.avif") }}" alt="">
+                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/newmenu.webp") }}" alt="">
                         <div class="info-wrap">
                             <h2>NEW MENU</h2>
                                 <a href="">
@@ -110,7 +110,7 @@
                 </div>
                 <div class="second-videos video-column">
                     <div class="tsrf-video">
-                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/thestarsarefalling.avif") }}" alt="">
+                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/thestarsarefalling.webp") }}" alt="">
                         <div class="info-wrap">
                             <h2>THE STARS<br>ARE FALLING</h2>
                                 <a href="">
@@ -122,7 +122,7 @@
                         </div>
                     </div>
                     <div class="sts-video">
-                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/sas.avif") }}" alt="">
+                        <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/sas.webp") }}" alt="">
                         <div class="info-wrap">
                             <h2>SAHABAT<br>TERBAIK SEDUNIA</h2>
                                 <a href="">
