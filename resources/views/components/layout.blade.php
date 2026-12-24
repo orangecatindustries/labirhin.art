@@ -15,8 +15,8 @@
     <!--<meta property="og:image" content="https://maumakanapa.art/static/imgs/maumakanapathumbnail.webp">-->
     <meta name="theme-color" content="#ff9900">
     {{ $head ?? '' }}
-    <script src="https://unpkg.com/htmx.org@2.0.4"></script>
-    <script src="https://unpkg.com/htmx-ext-head-support@2.0.1/head-support.js"></script>
+    <script src="{{ asset("js/htmx.js")}}"></script>
+    <script src="{{ asset("js/htmx-head.js")}}"></script>
     <script>
         function onPageReady(fn) {
             if (document.readyState === 'loading') {
