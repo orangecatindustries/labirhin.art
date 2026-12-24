@@ -24,7 +24,7 @@
             <div class="tsrf wrapped">
                 <h2>THE STARS<br>ARE FALLING</h2>
                 <div class="tsrf-wrap wrapped-wrap">
-                    <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/postertsrf.jpg") }}" alt="">
+                    <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/postertsrf.webp") }}" alt="">
                     <div class="info-wrap">
                         <a href="https://letterboxd.com/film/the-stars-are-falling/">
                             <div class="info-buttons button-styling">Letterboxd</div>
@@ -41,7 +41,7 @@
             <div class="mma wrapped">
                 <h2>MAU<br>MAKAN APA?</h2>
                 <div class="mma-wrap wrapped-wrap">
-                    <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/postermma.jpg") }}" alt="">
+                    <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/postermma.webp") }}" alt="">
                     <div class="info-wrap">
                         <a href="https://www.youtube.com/watch?v=KxKA8qY0Shs">
                             <div class="info-buttons button-styling">Trailer</div>
