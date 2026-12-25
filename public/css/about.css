@@ -71,7 +71,7 @@
 
 .another-wrap-i-guess img {
     height: 100%;
-    transform-origin: top;
+    transform-origin: 150px 60px;
 }
 
 .main-info {
