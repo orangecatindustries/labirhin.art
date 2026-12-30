@@ -6,7 +6,7 @@
     <section id="info-top">
         <div class="video">
             <div class="video-wrap">
-                <video src="{{ asset('imgs/visualloop.mp4') }}" id="js-video" autoplay loop muted playsinline
+                <video src="{{ asset('videos/visualloop.webm') }}" id="js-video" autoplay loop muted playsinline
                     alt=""></video>
             </div>
             <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
@@ -87,24 +87,24 @@
                         <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/newmenu.webp") }}" alt="">
                         <div class="info-wrap">
                             <h2>NEW MENU</h2>
-                                <a href="">
-                                    <div class="info-buttons button-styling">Youtube</div>
-                                </a>
-                                <a href="">
-                                    <div class="info-buttons button-styling">Music</div>
-                                </a>
+                            <a href="">
+                                <div class="info-buttons button-styling">Youtube</div>
+                            </a>
+                            <a href="">
+                                <div class="info-buttons button-styling">Music</div>
+                            </a>
                         </div>
                     </div>
                     <div class="stop-video">
                         <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/STOP.webp") }}" alt="">
                         <div class="info-wrap">
                             <h2>STOP</h2>
-                                <a href="">
-                                    <div class="info-buttons button-styling">Youtube</div>
-                                </a>
-                                <a href="">
-                                    <div class="info-buttons button-styling">Music</div>
-                                </a>
+                            <a href="">
+                                <div class="info-buttons button-styling">Youtube</div>
+                            </a>
+                            <a href="">
+                                <div class="info-buttons button-styling">Music</div>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -113,24 +113,24 @@
                         <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/thestarsarefalling.webp") }}" alt="">
                         <div class="info-wrap">
                             <h2>THE STARS<br>ARE FALLING</h2>
-                                <a href="">
-                                    <div class="info-buttons button-styling">Youtube</div>
-                                </a>
-                                <a href="">
-                                    <div class="info-buttons button-styling">Music</div>
-                                </a>
+                            <a href="">
+                                <div class="info-buttons button-styling">Youtube</div>
+                            </a>
+                            <a href="">
+                                <div class="info-buttons button-styling">Music</div>
+                            </a>
                         </div>
                     </div>
                     <div class="sts-video">
                         <img data-tilt data-tilt-scale="1.05" src="{{ asset("imgs/sas.webp") }}" alt="">
                         <div class="info-wrap">
                             <h2>SAHABAT<br>TERBAIK SEDUNIA</h2>
-                                <a href="">
-                                    <div class="info-buttons button-styling">Youtube</div>
-                                </a>
-                                <a href="">
-                                    <div class="info-buttons button-styling">Music</div>
-                                </a>
+                            <a href="">
+                                <div class="info-buttons button-styling">Youtube</div>
+                            </a>
+                            <a href="">
+                                <div class="info-buttons button-styling">Music</div>
+                            </a>
                         </div>
                     </div>
                 </div>

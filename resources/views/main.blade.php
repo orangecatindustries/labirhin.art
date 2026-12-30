@@ -12,7 +12,7 @@
     <section id="main">
         <div class="main-topic">
             <div class="video">
-                <video src="{{ asset('imgs/preview.mp4') }}" id="js-video" autoplay loop muted playsinline
+                <video src="{{ asset('videos/preview.webm') }}" id="js-video" autoplay loop muted playsinline
                     alt=""></video>
                 <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
                 <div class="main-text">
@@ -102,15 +102,54 @@
                     <div class="mma-info">
                         <div class="carousel-wrap">
                             <button class="carousel-prev"></button>
-                            <iframe class="carousel carousel-inicial"
-                                src="https://www.youtube.com/embed/KxKA8qY0Shs?si=8mlVh86oWe-hFBcb" frameborder="0"
-                                allowfullscreen="true"></iframe>
-                            <iframe class="carousel" src="https://www.youtube.com/embed/nULDCRuoCx0?si=dL3_Zc52fzghALma"
-                                frameborder="0" allowfullscreen="true"></iframe>
-                            <iframe class="carousel" src="https://www.youtube.com/embed/FMm5TtjC5LE?si=7W-KyADnFYXdpgfk"
-                                frameborder="0" allowfullscreen="true"></iframe>
-                            <iframe class="carousel" src="https://www.youtube.com/embed/FVEOZCu91i8?si=_xjOUFerXCmaTwJY"
-                                frameborder="0" allowfullscreen="true"></iframe>
+                            <div class="carousel carousel-inicial">
+                                <div class="carousel-fill">
+                                    <div class="play-button">
+                                        <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+                                            <path d="M256 48C141.31 48 48 141.31 48 256s93.31 208 208 208 208-93.31 208-208S370.69 48 256 48zm-56 296V168l144 88z" fill="currentColor" />
+                                        </svg>
+                                    </div>
+                                    <img class="carousel-image" src="{{ asset("imgs/mma-intro-thumbnail.webp")}}" alt="">
+                                </div>
+                                <iframe src="https://www.youtube.com/embed/KxKA8qY0Shs?si=8mlVh86oWe-hFBcb"
+                                    frameborder="0" allowfullscreen="true"></iframe>
+                            </div>
+                            <div class="carousel">
+                                <div class="carousel-fill">
+                                    <div class="play-button">
+                                        <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+                                            <path d="M256 48C141.31 48 48 141.31 48 256s93.31 208 208 208 208-93.31 208-208S370.69 48 256 48zm-56 296V168l144 88z" fill="currentColor" />
+                                        </svg>
+                                    </div>
+                                    <img class="carousel-image" src="{{ asset("imgs/mma-one-thumbnail.webp")}}" alt="">
+                                </div>
+                                <iframe src="https://www.youtube.com/embed/nULDCRuoCx0?si=dL3_Zc52fzghALma"
+                                    frameborder="0" allowfullscreen="true"></iframe>
+                            </div>
+                            <div class="carousel">
+                                <div class="carousel-fill">
+                                    <div class="play-button">
+                                        <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+                                            <path d="M256 48C141.31 48 48 141.31 48 256s93.31 208 208 208 208-93.31 208-208S370.69 48 256 48zm-56 296V168l144 88z" fill="currentColor" />
+                                        </svg>
+                                    </div>
+                                    <img class="carousel-image" src="{{ asset("imgs/mma-two-thumbnail.webp")}}" alt="">
+                                </div>
+                                <iframe src="https://www.youtube.com/embed/FMm5TtjC5LE?si=7W-KyADnFYXdpgfk"
+                                    frameborder="0" allowfullscreen="true"></iframe>
+                            </div>
+                            <div class="carousel">
+                                <div class="carousel-fill">
+                                    <div class="play-button">
+                                        <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+                                            <path d="M256 48C141.31 48 48 141.31 48 256s93.31 208 208 208 208-93.31 208-208S370.69 48 256 48zm-56 296V168l144 88z" fill="currentColor" />
+                                        </svg>
+                                    </div>
+                                    <img class="carousel-image" src="{{ asset("imgs/mma-three-thumbnail.webp")}}" alt="">
+                                </div>
+                                <iframe src="https://www.youtube.com/embed/FVEOZCu91i8?si=_xjOUFerXCmaTwJY"
+                                    frameborder="0" allowfullscreen="true"></iframe>
+                            </div>
                             <button class="carousel-next"></button>
                         </div>
                         <div class="mma-text">

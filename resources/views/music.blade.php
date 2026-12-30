@@ -36,7 +36,7 @@
     <section id="info-top">
         <div class="video">
             <div class="video-wrap">
-                <video src="{{ asset('imgs/angkasa.mp4') }}" id="js-video" autoplay loop muted playsinline
+                <video src="{{ asset('videos/angkasa.webm') }}" id="js-video" autoplay loop muted playsinline
                     alt=""></video>
             </div>
             <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
@@ -64,13 +64,13 @@
                                 </svg>
                             </div>
                             <h3>HEXA</h3>
-                            <a href="https://on.soundcloud.com/35M4YQsECAwEZVzU7v" target="_blank"
-                                rel="noopener" class="platform-btn spotify">
-                                <div class="info-buttons button-styling"button-styling">SoundCloud</div>
+                            <a href="https://on.soundcloud.com/35M4YQsECAwEZVzU7v" target="_blank" rel="noopener"
+                                class="platform-btn spotify">
+                                <div class="info-buttons button-styling" button-styling">SoundCloud</div>
                             </a>
                             <a href="https://youtu.be/zWOxdpzlLe8" target="_blank" rel="noopener"
                                 class="platform-btn youtube">
-                                <div class="info-buttons button-styling"button-styling">YouTube Music</div>
+                                <div class="info-buttons button-styling" button-styling">YouTube Music</div>
                             </a>
                         </div>
                     </div>
@@ -88,7 +88,7 @@
                             <h3>NEW MENU</h3>
                             <a href="https://open.spotify.com/artist/2rYGNtQDYXTIbFHWYUCFqJ" target="_blank"
                                 rel="noopener" class="platform-btn spotify">
-                                <div class="info-buttons button-styling"button-styling">Spotify</div>
+                                <div class="info-buttons button-styling" button-styling">Spotify</div>
                             </a>
                             <a href="https://www.youtube.com/watch?v=Vesh2adg2kI" target="_blank" rel="noopener"
                                 class="platform-btn youtube">
@@ -320,7 +320,7 @@
                             <h3>MAU MAKAN APA? [OST]</h3>
                             <a href="https://open.spotify.com/album/6ZB19k7qtZaTV3t9agXh53" target="_blank"
                                 rel="noopener" class="platform-btn spotify">
-                                <div class="info-buttons button-styling"button-styling">Spotify</div>
+                                <div class="info-buttons button-styling" button-styling">Spotify</div>
                             </a>
                             <a href="https://music.apple.com/us/album/mau-makan-apa-original-soundtrack/1866725601"
                                 target="_blank" rel="noopener" class="platform-btn apple">
@@ -332,7 +332,7 @@
                             </a>
                             <a href="https://labilabirhin.bandcamp.com/album/mau-makan-apa-ost" target="_blank"
                                 rel="noopener" class="platform-btn bandcamp">
-                                <div class="info-buttons button-styling"button-styling">Bandcamp</div>
+                                <div class="info-buttons button-styling" button-styling">Bandcamp</div>
                             </a>
                         </div>
                     </div>
@@ -362,7 +362,7 @@
                             </a>
                             <a href="https://soundcloud.com/0281947365/labirhin-kanjut-lagi" target="_blank"
                                 rel="noopener" class="platform-btn soundcloud">
-                                <div class="info-buttons button-styling"button-styling">SoundCloud</div>
+                                <div class="info-buttons button-styling" button-styling">SoundCloud</div>
                             </a>
                             <a href="https://www.deezer.com/en/album/887302032" target="_blank" rel="noopener"
                                 class="platform-btn deezer">
@@ -394,7 +394,7 @@
                             </a>
                             <a href="https://youtu.be/1nF75s7xESk" target="_blank" rel="noopener"
                                 class="platform-btn youtube">
-                                <div class="info-buttons button-styling"button-styling">YouTube Music</div>
+                                <div class="info-buttons button-styling" button-styling">YouTube Music</div>
                             </a>
                             <a href="https://music.apple.com/us/album/stop/1854851803" target="_blank" rel="noopener"
                                 class="platform-btn apple">
@@ -428,7 +428,7 @@
                             </a>
                             <a href="https://music.apple.com/us/album/selamat-berbelanja/1866725601?i=1866725905"
                                 target="_blank" rel="noopener" class="platform-btn apple">
-                                <div class="info-buttons button-styling"button-styling">Apple Music</div>
+                                <div class="info-buttons button-styling" button-styling">Apple Music</div>
                             </a>
                             <a href="https://soundcloud.com/0281947365/selamat-berbelanjam" target="_blank"
                                 rel="noopener" class="platform-btn soundcloud">
@@ -458,7 +458,7 @@
                             <h3>NEED SOMEONE LIKE YOU</h3>
                             <a href="https://open.spotify.com/artist/2rYGNtQDYXTIbFHWYUCFqJ" target="_blank"
                                 rel="noopener" class="platform-btn spotify">
-                                <div class="info-buttons button-styling"button-styling">Spotify</div>
+                                <div class="info-buttons button-styling" button-styling">Spotify</div>
                             </a>
                             <a href="https://youtu.be/FlgQF9le4lE" target="_blank" rel="noopener"
                                 class="platform-btn youtube">
@@ -514,7 +514,7 @@
                             </a>
                             <a href="https://labilabirhin.bandcamp.com/track/bambangs-new-face" target="_blank"
                                 rel="noopener" class="platform-btn bandcamp">
-                                <div class="info-buttons button-styling"button-styling">Bandcamp</div>
+                                <div class="info-buttons button-styling" button-styling">Bandcamp</div>
                             </a>
                         </div>
                     </div>
@@ -552,7 +552,7 @@
                             </a>
                             <a href="https://labilabirhin.bandcamp.com/track/kandang-kekuatan-super" target="_blank"
                                 rel="noopener" class="platform-btn bandcamp">
-                                <div class="info-buttons button-styling"button-styling">Bandcamp</div>
+                                <div class="info-buttons button-styling" button-styling">Bandcamp</div>
                             </a>
                         </div>
                     </div>
@@ -636,7 +636,7 @@
                             </a>
                             <a href="https://youtu.be/x_fbWMbSa2g" target="_blank" rel="noopener"
                                 class="platform-btn youtube">
-                                <div class="info-buttons button-styling"button-styling">YouTube Music</div>
+                                <div class="info-buttons button-styling" button-styling">YouTube Music</div>
                             </a>
                             <a href="https://music.apple.com/us/album/moving-away-from-perfect/1854319628"
                                 target="_blank" rel="noopener" class="platform-btn apple">

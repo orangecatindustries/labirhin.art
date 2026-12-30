@@ -5,7 +5,7 @@
     <section id="about">
         <div class="main-about">
             <div class="background-video">
-                <video src="{{ asset("imgs/aboutbackground.mp4") }}" id="js-video" autoplay loop muted
+                <video src="{{ asset("videos/aboutbackground.webm") }}" id="js-video" autoplay loop muted
                     playsinline></video>
                 <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
                 <div class="main-info">

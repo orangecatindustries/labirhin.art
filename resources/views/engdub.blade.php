@@ -5,7 +5,7 @@
     <section id="info-top">
         <div class="video">
             <div class="video-wrap">
-                <video src="{{ asset('imgs/pantai2.mp4') }}" id="js-video" autoplay loop muted playsinline
+                <video src="{{ asset('videos/pantai2.webm') }}" id="js-video" autoplay loop muted playsinline
                     alt=""></video>
             </div>
             <canvas aria-hidden="true" class="canvas" id="js-canvas"></canvas>
@@ -99,7 +99,8 @@
             </div>
             <div class="donations-wrap">
                 <div class="wrappy-wrap">
-                    <a href="https://ko-fi.com/awoominatirecords"><button class="donations-button button-styling">Donate for the
+                    <a href="https://ko-fi.com/awoominatirecords"><button class="donations-button button-styling">Donate
+                            for the
                             voices!</button></a>
                     <h3>
                         IF YOU ENJOY<br>WHAT YOU SEE!</h3>
