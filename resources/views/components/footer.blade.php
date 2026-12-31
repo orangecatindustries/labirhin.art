@@ -44,10 +44,11 @@
         <h3 style="margin: 10px;">for contact: <b>hi@scraper.die</b></h3>
         <h3 style="margin: 10px; margin-bottom: 15px;">website made with love, by laurah ♥</h3>
     </div>
-    <!-- Privacy-friendly analytics by Plausible -->
-    <script async src="https://plausible.io/js/pa-p40KZmZbH_7mjpUwXOph3.js"></script>
-    <script>
-        window.plausible = window.plausible || function () { (plausible.q = plausible.q || []).push(arguments) }, plausible.init = plausible.init || function (i) { plausible.o = i || {} };
-        plausible.init()
-    </script>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://a.labirhinbrands.net/js/pa-aNlIOIFpKsDKKZJeLiUdp.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+
 </footer>
