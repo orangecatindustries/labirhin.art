@@ -9,7 +9,6 @@
         ['https://shop.labirhin.com', 'shop', 'Shop'],
         ['https://maumakanapa.wiki.gg', 'wiki', 'Wiki'],
         ['https://patreon.com/@labirhin', 'patreon-icon', 'Patreon'],
-        ['https://discord.gg/labirhin', 'discord', 'Discord'],
     ];
 
     $linksFirst = [
@@ -23,9 +22,7 @@
     $linksSecond = [
         ['https://maumakanapa.art', 'comic', 'Mau Makan Apa'],
         ['https://shop.labirhin.com', 'shop', 'Shop'],
-        ['https://maumakanapa.wiki.gg', 'wiki', 'Wiki'],
         ['https://patreon.com/@labirhin', 'patreon-icon', 'Patreon'],
-        ['https://discord.gg/labirhin', 'discord', 'Discord'],
     ];
 @endphp
 
@@ -34,17 +31,18 @@
         <div class="nav">
             <div class="main-nav">
                 <a href="/">
-                    <div class="logo2 button-styling">
+                    <div class="logo2 button-styling nav-button">
                         <img class="labirhin" src="{{ asset('imgs/labiPoint.webp') }}" alt="">
                     </div>
                 </a>
+                <div class="line-header" style=" border-right: 1px solid var(--main-border-color);"></div>
                 <div class="navright">
                     <div id="ham-expand" class="hamburgermenu button-styling">
                         <img src="{{ asset('svg/list.svg') }}" alt="">
                     </div>
                     @foreach ($links as [$href, $icon, $label])
                         <a href="{{ $href }}" alt="{{ $label }}">
-                            <div class="logo button-styling">
+                            <div class="logo button-styling nav-button">
                                 <img src="{{ asset("svg/{$icon}.svg") }}" alt="">
                                 <h2>{{ $label }}</h2>
                             </div>
@@ -56,7 +54,7 @@
                 <div class="first-header">
                     @foreach ($linksFirst as [$href, $icon, $label])
                         <a href="{{ $href }}" alt="{{ $label }}">
-                            <div class="logo-expand">
+                            <div class="logo-expand nav-button">
                                 <img src="{{ asset("svg/{$icon}.svg") }}" alt="">
                                 <h2>{{ $label }}</h2>
                             </div>
@@ -66,7 +64,7 @@
                 <div class="second-header">
                     @foreach ($linksSecond as [$href, $icon, $label])
                         <a href="{{ $href }}" alt="{{ $label }}">
-                            <div class="logo-expand">
+                            <div class="logo-expand nav-button">
                                 <img src="{{ asset("svg/{$icon}.svg") }}" alt="">
                                 <h2>{{ $label }}</h2>
                             </div>
