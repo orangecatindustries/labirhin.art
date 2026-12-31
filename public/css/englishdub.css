@@ -16,7 +16,7 @@
     box-sizing: border-box;
     padding: 30px;
     align-items: center;
-    background: #232427;
+    background-color: #131313;
     border: 1px solid var(--main-border-color);
     border-radius: var(--main-border-radius);
 }

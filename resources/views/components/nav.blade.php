@@ -16,10 +16,10 @@
         ['/about', 'person', 'About'],
         ['/animation', 'pen', 'Animations'],
         ['/music', 'music-note', 'Music'],
-        ['/engdub', 'camera-reels', 'English Dub'],
     ];
 
     $linksSecond = [
+        ['/engdub', 'camera-reels', 'English Dub'],
         ['https://maumakanapa.art', 'comic', 'Mau Makan Apa'],
         ['https://shop.labirhin.com', 'shop', 'Shop'],
         ['https://patreon.com/@labirhin', 'patreon-icon', 'Patreon'],

@@ -150,8 +150,7 @@
                     }
                 });
             }
+            initPendulum();
         }
-
-        initPendulum();
     </script>
 </x-layout>
