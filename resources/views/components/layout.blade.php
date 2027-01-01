@@ -15,8 +15,6 @@
     <!--<meta property="og:image" content="https://maumakanapa.art/static/imgs/maumakanapathumbnail.webp">-->
     <meta name="theme-color" content="#ff9900">
     {{ $head ?? '' }}
-    <script src="{{ asset("js/htmx.js")}}"></script>
-    <script src="{{ asset("js/htmx-head.js")}}"></script>
     <script>
         function onPageReady(fn) {
             if (document.readyState === 'loading') {
@@ -29,7 +27,7 @@
     </script>
 </head>
 
-<body hx-ext="head-support" hx-boost="true" hx-target="#page-content" hx-select="#page-content" hx-swap="outerHTML">
+<body>
     <x-nav />
 
     <div id="page-content">
