@@ -29,7 +29,7 @@
                     <div class="first-info">
                         <div class="info-text">
                             <h3>ORGANIZED BY:</h1>
-                                <h3><a href="">AWOOMINATI<br>RECORDS</a></h3>
+                                <h3><a href="https://www.awoominatirecords.com/">AWOOMINATI<br>RECORDS</a></h3>
                         </div>
                         <div class="info-image">
                             <img src="{{ asset("imgs/awoominatirecords.webp") }}" alt="">
